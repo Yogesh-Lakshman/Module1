@@ -34,3 +34,4 @@ c is  2
 d is  9
 ```
 ## Result
+Thus,a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False` verified successfully.
